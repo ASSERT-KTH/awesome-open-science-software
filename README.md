@@ -110,6 +110,7 @@ Software Support for Open Science
 * [CRediT Matrix](https://credit.duinlab.nl) drafts CRediT contribution statements: assign the 14 roles in a grid, compare co-authors' answers with your draft, and export the statement, JATS4R XML or a contribution heatmap. Runs in the browser and works offline. MIT licensed ([GitHub](https://github.com/simonvanlierde/credit-matrix)).
 * [Space Mushroom](https://spacemushroom.com) is a free open materials database (metals, polymers, ceramics, composites, space materials) in which each value is shown with its unit, test conditions, method and source. Data is CC BY 4.0, with CSV downloads, a [dataset repository](https://github.com/simulsarker007/open-materials-database) and a read-only remote MCP server ([repo](https://github.com/simulsarker007/space-mushroom-mcp)).
 * [citeparse](https://github.com/un-seen/citeparse) turns pasted reference strings into CSL-JSON or BibTeX with a small model on a laptop CPU, and checks each one on Crossref and OpenAlex to flag wrong or unregistered DOIs and invented citations. 
+* [Classic Guitar Pedal Circuits Dataset](https://github.com/0xDrummer/classic-pedal-circuits) is a CC BY 4.0 open dataset of 72 canonical analog guitar effect circuits (1962–2016) in CSV and JSON with standardized topology summaries, 288 structured traits, `CITATION.cff`, and a permanent CERN Zenodo archive ([DOI 10.5281/zenodo.25012608](https://doi.org/10.5281/zenodo.25012608) | [docs hub](https://pedalsort.com/research)).
 
 -------
 
