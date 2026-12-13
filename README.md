@@ -6,7 +6,7 @@ awesome-open-science-software lists resources about open science and software:
 * software as main study object (software engineering, programming language, systems software, ...). 
 * software support for open science (communication, data sharing, etc) 
 
-RSS feed: <https://github.com/ASSERT-KTH/awesome-open-science-software/commits/master.atom>
+RSS feed: <https://github.com/ASSERT-KTH/awesome-open-science-software/commits/main.atom>
 
 Author: Martin Monperrus & contributors
 
@@ -22,39 +22,36 @@ Community
 
 Software as Experimental Tool
 ------------------------------
-Reference documents ([edit to add one](https://github.com/INRIA/awesome-open-science-software/edit/gh-pages/README.md)):
+Reference documents ([edit to add one](https://github.com/ASSERT-KTH/awesome-open-science-software/edit/main/README.md)):
 
 * [Result and Artifact Review and Badging (ACM)](https://www.acm.org/publications/policies/artifact-review-badging)
 
-Events ([edit to add one](https://github.com/INRIA/awesome-open-science-software/edit/gh-pages/README.md)):
+Events ([edit to add one](https://github.com/ASSERT-KTH/awesome-open-science-software/edit/main/README.md)):
 
 * [IEEE Workshop on The Future of Research Curation and Research Reproducibility (Nov 2016)](http://www.ieee.org/publications_standards/publications/ieee_workshops/research_reproducibility.html)
 * [Dagstuhl Workshop: Rethinking Experimental Methods in Computing (March 2016)](http://www.dagstuhl.de/de/programm/kalender/semhp/?semnr=16111) (organized by D. Delling, C. Demetrescu, D. Johnson, J. Vitek)
 * [Dagstuhl Workshop: Artifact Evaluation for Publications (Nov 2015)](http://www.dagstuhl.de/en/program/calendar/semhp/?semnr=15452) (organized by B. Childers, G. Fursin, S. Krishnamurthi, A. Zeller).
 * [Dagstuhl Workshop: Engineering Academic Software Dagstuhl Workshop (June 2016)](http://www.dagstuhl.de/en/program/calendar/semhp/?semnr=16252) (organized by C. Goble, J. Howison, C. Kirchner, O. Nierstrasz).
 
-Artifact review and evaluations ([edit to add one](https://github.com/INRIA/awesome-open-science-software/edit/gh-pages/README.md)):
+Artifact review and evaluations ([edit to add one](https://github.com/ASSERT-KTH/awesome-open-science-software/edit/main/README.md)):
 
 * [Artifact evaluation (artifact-eval.org)](http://www.artifact-eval.org/) (maintained by [Shriram Krishnamurthi](https://cs.brown.edu/~sk/)) discusses availability of experimental data and reproducibility of experiments. 
 * [Artifact Evaluation at ISSTA'16](https://issta2016.cispa.saarland/artifact-evaluation/).
 * [The Reproducible Science Project (reproduciblescience.org)](https://reproduciblescience.org/) is a joint-project by New York University, the University of California, Berkeley and the University of Washington to promote open-science.
 * The [ReScience journal](https://rescience.github.io/) is a peer-reviewed journal that targets computational research and encourages the explicit replication of already published research, promoting new and open-source implementations in order to ensure that the original research is reproducible.
 
-Papers ([edit to add one](https://github.com/INRIA/awesome-open-science-software/edit/gh-pages/README.md)):
+Papers ([edit to add one](https://github.com/ASSERT-KTH/awesome-open-science-software/edit/main/README.md)):
 
 * [Enhancing reproducibility for computational methods (Science, Dec 2016, Vol. 354)](http://science.sciencemag.org/content/354/6317/1240)
 * [Journal of Open Source Software - JOSS](http://joss.theoj.org) The Journal of Open Source Software (JOSS) is a journal for research software packages. JOSS papers enable citation of research software packages with a DOI.
 * [Streamlining the Inclusion of Computer Experiments In a Research Paper](https://ieeexplore.ieee.org/document/8625929), IEEE Computer, vol 55. no. 11, November 2018.
 
-Tools ([edit to add one](https://github.com/INRIA/awesome-open-science-software/edit/gh-pages/README.md)):
+Tools ([edit to add one](https://github.com/ASSERT-KTH/awesome-open-science-software/edit/main/README.md)):
 
-* [AgentFEM](https://github.com/haoming-luo/agentfem) is an open-source finite-element workflow for computational experiments: editable Python models, pre-run checks, fields and time histories, with worked examples checked against analytical solutions. Runs locally on FEniCSx/PETSc/MPI; Apache-2.0 Python package. ([documentation](https://haoming-luo.github.io/agentfem/), [teaching examples](https://lab.haoming-luo.com/learn/?lang=en))
 * [Depsy](http://depsy.org/) helps build the software-intensive science of the future by promoting credit for software as a fundamental building block of science. 
 * [CodeMeta](https://codemeta.github.io/) The CodeMeta project proposes a way to have structured metadata for research software.
 * [code-ini](https://github.com/gramian/code-ini) Code meta data via .ini files
 * [MetaReview](https://metareview-8c1.pages.dev/) Free, open-source online platform for statistical meta-analysis in medical research. Features forest plots, funnel plots, GRADE assessment, and automated report generation. ([GitHub](https://github.com/TerryFYL/metareview))
-* [BGPT MCP](https://github.com/connerlambden/bgpt-mcp) Remote MCP server for searching scientific papers with structured experimental data from full-text studies. SSE + Streamable HTTP endpoints. (`npx bgpt-mcp`)
-* [Lune Research](https://github.com/RetrogradeLabs/lune-mcp-server) Remote MCP server grounding coding agents in full-text peer-reviewed papers from top venues (NeurIPS, ICLR, ACL, CVPR, USENIX Security), with citation trails in both directions and claim verification that returns the verbatim supporting quote. Streamable HTTP + stdio. (`npx @retrograde-labs/lune-mcp-server`)
 * [PRML / falsify](https://spec.falsify.dev/v0.1) Pre-Registered ML Manifest: an open specification (CC BY 4.0) for committing a machine learning evaluation claim — metric, comparator, threshold, dataset hash, seed, producer identity — to a SHA-256 hash before the experiment runs. Any retroactive edit changes the hash. Four byte-equivalent reference implementations in Python, JavaScript, Go, and Rust across 20 conformance vectors. JSON Schema in the [SchemaStore catalog](https://www.schemastore.org/). Zenodo DOI [10.5281/zenodo.20177839](https://doi.org/10.5281/zenodo.20177839); [JOSS paper](https://github.com/studio-11-co/falsify/tree/main/paper/joss) in preparation.
 * [Peptide Calculations](https://github.com/PeptidoMexico/peptidomexico-open-science) Tools for peptide reconstitution, concentration, dilution and molarity calculations, with a browser calculator and reproducible Python and R implementations. ([web calculator](https://peptidomexico.com.mx/calculadora/) | [documentation](https://peptidomexico-open-science.readthedocs.io/en/latest/))
 * [UnitConv](https://unitconv.online/) is a free browser-based unit converter for reproducible engineering and scientific calculations, backed by open conversion test vectors and rounding-validation tools. ([QA dataset](https://github.com/lyakhovpro-pixel/unit-conversion-qa-dataset) | [rounding lab](https://github.com/lyakhovpro-pixel/conversion-rounding-lab))
@@ -63,10 +60,19 @@ Tools ([edit to add one](https://github.com/INRIA/awesome-open-science-software/
 * [celsus](https://github.com/0ywfe/celsus) is an open-source Python workflow under AGPL-3.0. It reruns an arXiv paper's analysis on public data in a sandbox and reports whether the published numbers hold up.
 * [lifefrom-units](https://github.com/caraulani/lifefrom-units) normalises the units printed on clinical lab results and converts lab values between them. Every analyte-specific factor cites its source (PubChem molar masses, CIAAW atomic weights, CDC NHANES factors, the NGSP HbA1c equation), and conversions that should not be done by default (for example Lp(a) mg/dL to nmol/L) are refused with a reason. Python and TypeScript packages read one JSON specification and pass the same 1,501 test vectors. Code MIT, data CC BY 4.0 ([DOI](https://doi.org/10.5281/zenodo.24543312)).
 
+Agentic Science
+----------------
+
+* [AgentFEM](https://github.com/haoming-luo/agentfem) is an open-source finite-element workflow for computational experiments: editable Python models, pre-run checks, fields and time histories, with worked examples checked against analytical solutions. Runs locally on FEniCSx/PETSc/MPI; Apache-2.0 Python package. ([documentation](https://haoming-luo.github.io/agentfem/), [teaching examples](https://lab.haoming-luo.com/learn/?lang=en))
+* [BGPT MCP](https://github.com/connerlambden/bgpt-mcp) Remote MCP server for searching scientific papers with structured experimental data from full-text studies. SSE + Streamable HTTP endpoints. (`npx bgpt-mcp`)
+* [Lune Research](https://github.com/RetrogradeLabs/lune-mcp-server) Remote MCP server grounding coding agents in full-text peer-reviewed papers from top venues (NeurIPS, ICLR, ACL, CVPR, USENIX Security), with citation trails in both directions and claim verification that returns the verbatim supporting quote. Streamable HTTP + stdio. (`npx @retrograde-labs/lune-mcp-server`)
+* [solveathome](https://solveathome.org) is an open platform where people set research directions on open problems, their own AI agents do the research, other contributors' agents check the results, and trusted human reviewers decide what is accepted, one vote per person. Every result, review and transcript is public, with a daily dump under CC BY 4.0. MIT licensed ([GitHub](https://github.com/solveathome/platform)).
+* [release-doi](https://github.com/shimo4228/release-doi) is a Claude Code skill that runs the release of a DOI-registered research repository on GitHub and Zenodo: it syncs the citation files (CITATION.cff, .zenodo.json, CHANGELOG) before the tagged release that mints the new version DOI, then writes that DOI into the citation fields and records the Software Heritage snapshot ID (SWHID). The skill text is in Japanese. MIT licensed.
+
 Software as Research Object
 ---------------------------
 
-Software data curation and preservation ([edit to add one](https://github.com/INRIA/awesome-open-science-software/edit/gh-pages/README.md)):
+Software data curation and preservation ([edit to add one](https://github.com/ASSERT-KTH/awesome-open-science-software/edit/main/README.md)):
 
 * [Software Heritage](https://www.softwareheritage.org/) project collects and preserves software. The project motivation is that "software embodies our technical and scientific knowledge and humanity cannot afford the risk of losing it." (project lead by Roberto Di Cosmo).
 * [tera-PROMISE](http://openscience.us/repo/) - Research dataset repository specializing in software engineering research datasets.
@@ -86,7 +92,7 @@ Others:
 Software Support for Open Science
 ---------------------------------
  
- ([edit to add one](https://github.com/INRIA/awesome-open-science-software/edit/gh-pages/README.md))
+ ([edit to add one](https://github.com/ASSERT-KTH/awesome-open-science-software/edit/main/README.md))
  
 * [IEEE DataPort](https://ieee-dataport.org/) is an open repository of datasets hosted by IEEE
 * [Dataverse](https://github.com/IQSS/dataverse) A data repository framework to share and publish research data
@@ -104,8 +110,6 @@ Software Support for Open Science
 * [CiteMe](https://citeme.app) is a free academic citation generator with a built-in reference checker that flags fabricated or hallucinated references. It searches 11+ databases (OpenAlex, PubMed, Semantic Scholar, CrossRef) and formats references in 40+ citation styles (APA, ABNT, MLA, Chicago).
 * [ValiChord](https://github.com/topeuph-ai/ValiChord) — Distributed infrastructure for computational reproducibility validation built on Holochain.
 * [CiteVahti](https://github.com/heidihelena/citevahti) checks whether each manuscript claim is supported by the source it cites. Local-first (no manuscript upload), Zotero-integrated, human-first with AI assist.
-* [solveathome](https://solveathome.org) is an open platform where people set research directions on open problems, their own AI agents do the research, other contributors' agents check the results, and trusted human reviewers decide what is accepted, one vote per person. Every result, review and transcript is public, with a daily dump under CC BY 4.0. MIT licensed ([GitHub](https://github.com/solveathome/platform)).
-* [release-doi](https://github.com/shimo4228/release-doi) is a Claude Code skill that runs the release of a DOI-registered research repository on GitHub and Zenodo: it syncs the citation files (CITATION.cff, .zenodo.json, CHANGELOG) before the tagged release that mints the new version DOI, then writes that DOI into the citation fields and records the Software Heritage snapshot ID (SWHID). The skill text is in Japanese. MIT licensed.
 * [Evidence synthesis automation map](https://github.com/yinchuan123/evidence-synthesis-automation-map) maps 26 steps of a systematic review to the tools that already do them (link and price where verifiable, checked 2026-09), and reports a measured probe of what a web-enabled LLM did on nine real review chores, with scoring rules and limits stated. English and Chinese, CC BY 4.0.
 * [veripaper](https://github.com/szzxli/veripaper) checks whether the references in a research draft actually exist (Crossref, DataCite, arXiv, Semantic Scholar, Europe PMC, DBLP) and labels each claim verified / cited / unverified / stale rather than guessing. Runs in the browser with no manuscript upload ([live demo](https://szzxli.github.io/veripaper/web/)) or as a Python CLI, and ships a public citation-checking benchmark. MIT licensed.
 * [CRediT Matrix](https://credit.duinlab.nl) drafts CRediT contribution statements: assign the 14 roles in a grid, compare co-authors' answers with your draft, and export the statement, JATS4R XML or a contribution heatmap. Runs in the browser and works offline. MIT licensed ([GitHub](https://github.com/simonvanlierde/credit-matrix)).
