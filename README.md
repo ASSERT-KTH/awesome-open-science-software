@@ -117,6 +117,7 @@ Software Support for Open Science
 * [Space Mushroom](https://spacemushroom.com) is a free open materials database (metals, polymers, ceramics, composites, space materials) in which each value is shown with its unit, test conditions, method and source. Data is CC BY 4.0, with CSV downloads, a [dataset repository](https://github.com/simulsarker007/open-materials-database) and a read-only remote MCP server ([repo](https://github.com/simulsarker007/space-mushroom-mcp)).
 * [citeparse](https://github.com/un-seen/citeparse) turns pasted reference strings into CSL-JSON or BibTeX with a small model on a laptop CPU, and checks each one on Crossref and OpenAlex to flag wrong or unregistered DOIs and invented citations. 
 * [Knovum](https://github.com/madebyzan/knovum) is a local-first AI knowledge workspace that turns scattered notes, PDFs and recordings into connected knowledge, cited answers and finished work. MIT licensed.
+* [SciForge](https://github.com/shobhitvats/sciforge) is a local-first reproducible scientific computing workbench (Apache-2.0) spanning computational biology, chemistry, physics, materials science, and data science with 157/157 Level-4 benchmarks and automatic Workflow Run RO-Crate (`WRROC 1.1` + `W3C PROV-O`) SHA-256 provenance sealing.
 
 -------
 
