@@ -117,6 +117,7 @@ Software Support for Open Science
 * [Space Mushroom](https://spacemushroom.com) is a free open materials database (metals, polymers, ceramics, composites, space materials) in which each value is shown with its unit, test conditions, method and source. Data is CC BY 4.0, with CSV downloads, a [dataset repository](https://github.com/simulsarker007/open-materials-database) and a read-only remote MCP server ([repo](https://github.com/simulsarker007/space-mushroom-mcp)).
 * [citeparse](https://github.com/un-seen/citeparse) turns pasted reference strings into CSL-JSON or BibTeX with a small model on a laptop CPU, and checks each one on Crossref and OpenAlex to flag wrong or unregistered DOIs and invented citations. 
 * [Knovum](https://github.com/madebyzan/knovum) is a local-first AI knowledge workspace that turns scattered notes, PDFs and recordings into connected knowledge, cited answers and finished work. MIT licensed.
+* [OCToPy](https://github.com/alexgomb/octopy) is a cross-platform Python desktop workstation (PySide6/PyQtGraph) for strictly read-only analysis of proprietary Heidelberg Spectralis OCT (`.e2e`) and HEYEX NAS retinal databases, exporting reproducible provenance, contours, and volumetric ROIs in an open FAIR `.octopy.json` format alongside anonymized sample datasets. MIT licensed ([Zenodo DOI](https://doi.org/10.5281/zenodo.24720439)).
 
 -------
 
