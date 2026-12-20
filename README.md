@@ -117,6 +117,7 @@ Software Support for Open Science
 * [Space Mushroom](https://spacemushroom.com) is a free open materials database (metals, polymers, ceramics, composites, space materials) in which each value is shown with its unit, test conditions, method and source. Data is CC BY 4.0, with CSV downloads, a [dataset repository](https://github.com/simulsarker007/open-materials-database) and a read-only remote MCP server ([repo](https://github.com/simulsarker007/space-mushroom-mcp)).
 * [citeparse](https://github.com/un-seen/citeparse) turns pasted reference strings into CSL-JSON or BibTeX with a small model on a laptop CPU, and checks each one on Crossref and OpenAlex to flag wrong or unregistered DOIs and invented citations. 
 * [Knovum](https://github.com/madebyzan/knovum) is a local-first AI knowledge workspace that turns scattered notes, PDFs and recordings into connected knowledge, cited answers and finished work. MIT licensed.
+* [de440s-eclipse-2027](https://github.com/nderkowski/de440s-eclipse-2027) is a reproducible open-data example for the 2 August 2027 total solar eclipse: a CC BY 4.0 table (392 towns, CSV/JSON) with an MIT-licensed standard-library Python lookup script, tests, and a full Skyfield cross-check (1,685 timings, worst residual 0.55 s). Related regional maps and 23-place field kit are archived on Zenodo ([10.5281/zenodo.25253288](https://doi.org/10.5281/zenodo.25253288)).
 
 -------
 
