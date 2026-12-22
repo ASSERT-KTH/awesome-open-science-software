@@ -117,6 +117,7 @@ Software Support for Open Science
 * [Space Mushroom](https://spacemushroom.com) is a free open materials database (metals, polymers, ceramics, composites, space materials) in which each value is shown with its unit, test conditions, method and source. Data is CC BY 4.0, with CSV downloads, a [dataset repository](https://github.com/simulsarker007/open-materials-database) and a read-only remote MCP server ([repo](https://github.com/simulsarker007/space-mushroom-mcp)).
 * [citeparse](https://github.com/un-seen/citeparse) turns pasted reference strings into CSL-JSON or BibTeX with a small model on a laptop CPU, and checks each one on Crossref and OpenAlex to flag wrong or unregistered DOIs and invented citations. 
 * [Knovum](https://github.com/madebyzan/knovum) is a local-first AI knowledge workspace that turns scattered notes, PDFs and recordings into connected knowledge, cited answers and finished work. MIT licensed.
+* [Labweave](https://labweave.co/projects) is an open catalog of published computational biology findings whose authors state that wet-lab validation is still needed (each verified every six hours against open-access PMC full text) alongside published outside-user rates of US and European core facilities. Data is CC BY 4.0 with JSON and CSV downloads on [GitHub](https://github.com/founden-bot/lab-validation-requests), a citable [Zenodo DOI](https://doi.org/10.5281/zenodo.25438028), [bio.tools](https://bio.tools/labweave_lab_validation_requests) and SciCrunch (`RRID:SCR_029490`).
 
 -------
 
