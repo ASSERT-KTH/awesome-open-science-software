@@ -1,0 +1,5 @@
+schema = "https://github.com/monperrus/repo-metadata-schemas/blob/8d047d98109d594bcd48482c851bbfef6574d73e/root.schema.json"
+
+[links]
+schema = "https://github.com/monperrus/repo-metadata-schemas/blob/69abaf774875006c2354e1f447b845d5ac41dba5/links.schema.json"
+public_url = "https://github.com/INRIA/awesome-open-science-software"
