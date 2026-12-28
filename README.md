@@ -61,6 +61,8 @@ Tools ([edit to add one](https://github.com/ASSERT-KTH/awesome-open-science-soft
 * [lifefrom-units](https://github.com/caraulani/lifefrom-units) normalises the units printed on clinical lab results and converts lab values between them. Every analyte-specific factor cites its source (PubChem molar masses, CIAAW atomic weights, CDC NHANES factors, the NGSP HbA1c equation), and conversions that should not be done by default (for example Lp(a) mg/dL to nmol/L) are refused with a reason. Python and TypeScript packages read one JSON specification and pass the same 1,501 test vectors. Code MIT, data CC BY 4.0 ([DOI](https://doi.org/10.5281/zenodo.24543312)).
 * [DataCheck Source Data Case Studies & Pure-BigInt GRIM Reference](https://github.com/datacheck-cc/source-data-case-studies) Zero-dependency MIT ES module (`grim.mjs`, 244 Python `Decimal` parity vectors) for exact-decimal GRIM statistical consistency checks alongside 20 retracted *Nature* Portfolio source-data workbooks and 58 co-located P0/P1 tabular anomaly excerpts. Zenodo DOI [10.5281/zenodo.24524868](https://doi.org/10.5281/zenodo.24524868) ([browser GRIM calculator](https://datacheck.cc/en/tools/grim-test) | [local workbook precheck](https://datacheck.cc/en/tools/source-data-precheck)).
 
+* [provably-fair-verifier](https://github.com/Kuldar-K/provably-fair-verifier) is a standard-library Python CLI for checkable computation: it recomputes HMAC-SHA256 dice, crash and limbo outcomes from a server seed, client seed and nonce, verifies the SHA-256 server-seed commitment published before play, and ships 25 committed test vectors, batch auditing and a chi-squared uniformity test (MIT, Zenodo 10.5281/zenodo.25626749).
+
 Agentic Science
 ----------------
 
