@@ -89,6 +89,7 @@ Others:
 * The [Evaluate Collaboratory](http://evaluate.inf.usi.ch/) (managed by [Matthias Hauswirth](http://www.inf.usi.ch/faculty/hauswirth/)) is a hub for everybody interested in understanding and improving the state of practice in experimental evaluation in software science.
 * The [Github group "opensciences"](https://github.com/opensciences) (initiated by Tim Menzies) contains the source of http://openscience.us/, which is an "open science for software engineering portal".
 * [SoftwareEngineeringToolDemos](https://github.com/SoftwareEngineeringToolDemos) This Github group gathers software prototypes associated with software-engineering publications (maintained by [Emerson Murphy-Hill](http://people.engr.ncsu.edu/ermurph3/) and his students). 
+* [SlopCodeMonitor](https://slopcodemonitor.ai/): empirical static-analysis dataset and observatory surveying 7,453 open-source GitHub repositories (~3.9B LOC across 121 languages) for cognitive ownership, dependency supply-chain review prompts, and pull-request review friction (created by Marco Ramilli, maintained by Evan Mercer; CC BY 4.0 CSV dataset on [Hugging Face](https://huggingface.co/datasets/Evan-Mercer-Dev/slopcodemonitor-oss-benchmark), [GitHub](https://github.com/evan-mercer-dev/slopcodemonitor.ai)).
 
 Software Support for Open Science
 ---------------------------------
