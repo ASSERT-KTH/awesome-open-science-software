@@ -117,6 +117,7 @@ Software Support for Open Science
 * [Space Mushroom](https://spacemushroom.com) is a free open materials database (metals, polymers, ceramics, composites, space materials) in which each value is shown with its unit, test conditions, method and source. Data is CC BY 4.0, with CSV downloads, a [dataset repository](https://github.com/simulsarker007/open-materials-database) and a read-only remote MCP server ([repo](https://github.com/simulsarker007/space-mushroom-mcp)).
 * [citeparse](https://github.com/un-seen/citeparse) turns pasted reference strings into CSL-JSON or BibTeX with a small model on a laptop CPU, and checks each one on Crossref and OpenAlex to flag wrong or unregistered DOIs and invented citations. 
 * [Knovum](https://github.com/madebyzan/knovum) is a local-first AI knowledge workspace that turns scattered notes, PDFs and recordings into connected knowledge, cited answers and finished work. MIT licensed.
+* [VeriBulletin Retracted Open Datasets](https://retracteddata.veribulletin.com/) links retracted papers and expressions of concern (Crossref / Retraction Watch) to open datasets deposited in Zenodo, Dryad, and Figshare via DataCite DOIs, with keyless OpenAPI 3.1 JSON/RSS/Atom feeds. Public source catalog and conformance benchmarks at [GitHub](https://github.com/punnk/veribulletin-benchmarks) and Zenodo DOI [10.5281/zenodo.25624391](https://doi.org/10.5281/zenodo.25624391).
 
 -------
 
